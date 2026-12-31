@@ -31,6 +31,9 @@ To get camera-url link work with user and pw you have to deselect AUTH_HASH_IPS 
 ![Logo](admin/auth_hash_ips.png)
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 <!--
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
